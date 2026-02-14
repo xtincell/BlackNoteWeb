@@ -1,0 +1,19 @@
+{
+  "name": "blacknoteweb",
+  "version": "0.0.1",
+  "private": true,
+  "description": "BlackNoteWeb - Multi-module web application",
+  "workspaces": [
+    "modules/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "clean": "npm run clean --workspaces --if-present",
+    "dev": "echo 'Specify a module: npm run dev -w modules/<module-name>'"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
